@@ -1,4 +1,8 @@
 # 💫 About Me:
+### 👋 Hi, I’m Shravan
+
+I’m an **IT student** interested in **backend development, cloud infrastructure, and DevOps**, with hands-on experience building and **deploying Node.js services**, and working on **LLM-driven applications**.
+
 🔭 I’m currently working on<br><br>LLM-driven car lease contract review and negotiation AI assistant that analyzes legal clauses, identifies risks, and supports data-driven contract negotiation<br><br>Backend systems using Node.js, RESTful APIs, and database-driven architectures<br><br>Building and deploying applications with production-oriented practices<br><br>👯 I’m looking to collaborate on<br><br>Full-stack web and mobile applications<br><br>DevOps-focused projects (CI/CD, Docker, cloud deployments)<br><br>AWS-based projects involving scalable backend services and infrastructure design<br><br>Open-source projects with real-world use cases<br><br>🤝 I’m looking for help with<br><br>LLM application architecture (RAG pipelines, prompt design, evaluation)<br><br>AWS best practices for deployment, scaling, and cost optimization<br><br>Designing reliable DevOps workflows and cloud infrastructure<br><br>🌱 I’m currently learning<br><br>System design and backend scalability<br><br>LLM integration in production applications<br><br>AWS cloud architecture and services<br><br>DevOps practices (CI/CD, containerization, monitoring)<br><br>💬 Ask me about<br><br>Backend development with Node.js<br><br>REST API design and authentication<br><br>LLM-powered applications<br><br>Core Computer Science fundamentals (OS, DBMS, Networking)<br><br>⚡ Fun fact<br><br>I focus on understanding systems at a low level instead of treating frameworks as black boxes.
 
 
